@@ -1,0 +1,68 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-improve-overall-text-readability-by-adjusting-the-dark-mode-color-tokens-and-global-styles-so-body-text-muted-text-and-secondary-text-meet-strong-contrast-on-the-site-background-and-glass-panels",
+      "featureTitle": "Improve overall text readability by adjusting the dark-mode color tokens and global styles so body text, muted text, and secondary text meet strong contrast on the site background and glass panels.",
+      "files": [
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-audit-and-fix-section-level-tailwind-text-opacity-usage-e-g-text-foreground-60-70-80-so-paragraph-text-nav-links-footer-links-and-small-labels-remain-readable-against-both-the-radial-gradient-background-and-over-3d-animated-backgrounds",
+      "featureTitle": "Audit and fix section-level Tailwind text opacity usage (e.g., text-foreground/60, /70, /80) so paragraph text, nav links, footer links, and small labels remain readable against both the radial gradient background and over 3D/animated backgrounds.",
+      "files": [
+        "frontend/src/components/marketing/HeaderNav.tsx",
+        "frontend/src/components/marketing/sections/FeaturesSection.tsx",
+        "frontend/src/components/marketing/sections/FinalCtaSection.tsx",
+        "frontend/src/components/marketing/sections/FooterSection.tsx",
+        "frontend/src/components/marketing/sections/HeroSection.tsx",
+        "frontend/src/components/marketing/sections/HowItWorksSection.tsx",
+        "frontend/src/components/marketing/sections/PricingSection.tsx",
+        "frontend/src/components/marketing/sections/ProductPreviewSection.tsx",
+        "frontend/src/components/marketing/sections/StatsCounterSection.tsx",
+        "frontend/src/components/marketing/sections/TrustSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-glassmorphism-panels-do-not-reduce-legibility-adjust-the-glass-panel-utility-and-any-dependent-styling-to-provide-sufficient-background-opacity-and-or-overlay-so-text-inside-glasspanel-components-is-consistently-readable-across-all-sections",
+      "featureTitle": "Ensure glassmorphism panels do not reduce legibility: adjust the .glass-panel utility (and any dependent styling) to provide sufficient background opacity and/or overlay so text inside GlassPanel components is consistently readable across all sections.",
+      "files": [
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

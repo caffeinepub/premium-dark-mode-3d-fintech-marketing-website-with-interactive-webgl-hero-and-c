@@ -1,0 +1,110 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Improve dark-mode readability and glass-panel contrast on the marketing site",
+  "requirements": [
+    {
+      "id": "REQ-18",
+      "summary": "Adjust dark-mode color tokens and global styles to ensure body, muted, and secondary text meet strong contrast on backgrounds and glass panels.",
+      "acceptanceCriteria": [
+        "In dark mode, default body text and common secondary text styles (e.g., muted/secondary paragraphs) are clearly readable on the page background and on glass panels.",
+        "Update the relevant CSS variables and/or utility classes (e.g., foreground/muted-foreground/card and glass-panel styling) to improve contrast without breaking the existing futuristic theme.",
+        "Text contrast meets at least WCAG AA (4.5:1) for normal text in the primary marketing sections (Hero, Features, How It Works, Product Preview, Trust, Stats, Pricing, Final CTA, Footer)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update dark-mode CSS color tokens (especially muted-foreground and related secondary text variables) to increase baseline text contrast across the marketing site while preserving the existing futuristic theme."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Confirm Tailwind color token mappings (foreground/muted/card/background) correctly reflect the updated CSS variables and support readable secondary text utility usage throughout the site."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Audit and replace unsafe text opacity usage across sections so paragraphs, nav links, footer links, and labels remain readable over gradients and 3D/animated backgrounds.",
+      "acceptanceCriteria": [
+        "Primary paragraph text in sections (e.g., section subtitles and card descriptions) uses a readability-safe color/opacity that remains legible on dark backgrounds.",
+        "Navigation (header + mobile sheet) link text is readable in all states (default/hover) against the glass header background.",
+        "Footer small text and links remain readable (including disabled/placeholder states in the newsletter input)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/HeaderNav.tsx",
+          "operation": "modify",
+          "description": "Adjust navigation link text classes to reduce overuse of low-opacity foreground (e.g., raise from text-foreground/80 where needed) and ensure hover/default states remain readable on the glass header and mobile sheet."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Update hero subtitle and trust badge text opacity/classes so they remain readable over the radial gradient and 3D background (including separators and secondary labels)."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/FeaturesSection.tsx",
+          "operation": "modify",
+          "description": "Adjust section subtitle and card description text styles to use readability-safe muted/secondary text classes (avoid overly-dim text-foreground/* opacities)."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/HowItWorksSection.tsx",
+          "operation": "modify",
+          "description": "Update section subtitle and step descriptions to improve readability by raising text opacity or using stronger muted-foreground tokens consistently."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/ProductPreviewSection.tsx",
+          "operation": "modify",
+          "description": "Adjust section subtitle and loading fallback text styles so instructional/paragraph text remains readable on glass panels and the radial background."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/TrustSection.tsx",
+          "operation": "modify",
+          "description": "Fix low-opacity text usage in trust stats labels, testimonial roles, testimonial quotes, and partner logo container presentation so all labels/paragraphs stay legible against animated/gradient backgrounds."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/StatsCounterSection.tsx",
+          "operation": "modify",
+          "description": "Increase readability of metric labels by adjusting text opacity/classes to be consistently legible on the dark radial background."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/PricingSection.tsx",
+          "operation": "modify",
+          "description": "Improve readability for pricing period text and other secondary labels by adjusting text opacity/classes (avoid too-dim text-foreground/60 for normal-size text)."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/FinalCtaSection.tsx",
+          "operation": "modify",
+          "description": "Update final CTA paragraph text styling to a readability-safe secondary text color/opacity on the glass panel."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/FooterSection.tsx",
+          "operation": "modify",
+          "description": "Raise footer small text and link readability (brand blurb, link lists, copyright line, social icons), and ensure the newsletter input placeholder/disabled states remain legible on the dark background."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Strengthen glassmorphism panel styling so text inside GlassPanel remains consistently readable across all sections without changing layout composition.",
+      "acceptanceCriteria": [
+        "Text inside GlassPanel components (feature cards, trust stats, testimonials, partner logo container, etc.) is readable regardless of what’s behind the panel.",
+        "Glass panel borders/backgrounds still match the existing premium futuristic design, but with improved legibility.",
+        "No regressions to layout spacing or component composition (GlassPanel remains a wrapper component)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Revise the global .glass-panel utility to increase background opacity and/or add a subtle overlay/gradient so underlying animated/3D content does not reduce text legibility; preserve existing blur, border, and overall premium futuristic styling."
+        },
+        {
+          "path": "frontend/src/components/marketing/ui/GlassPanel.tsx",
+          "operation": "modify",
+          "description": "Ensure GlassPanel remains a wrapper component while preserving spacing and composition; only adjust class composition if needed to align with the improved .glass-panel utility (no structural/layout regressions)."
+        }
+      ]
+    }
+  ]
+}

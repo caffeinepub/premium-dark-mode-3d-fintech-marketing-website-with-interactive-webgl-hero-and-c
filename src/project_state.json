@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Design and build a high-converting, premium, futuristic dark-mode 3D fintech marketing website for a startup portfolio showcase, featuring WebGL/Three.js-style interactive 3D visuals, smooth animations, and conversion-optimized sections (hero, features, how-it-works, product preview, trust, stats, pricing, CTA, footer).",
+  "architectural_notes": [
+    "Primary theme: dark-mode fintech with deep navy base and neon cyan/purple glowing accents; glassmorphism and soft gradients.",
+    "Use WebGL/Three.js-style 3D visuals and micro-interactions (mouse-reactive, parallax depth, smooth scroll-triggered animations).",
+    "Conversion-focused marketing layout with strong CTAs, trust badges, security highlights, testimonials, and pricing tiers.",
+    "Performance requirement: keep 3D/animation lightweight and fast-loading; fully responsive across devices.",
+    "Accessibility/UX requirement: ensure high text readability with sufficient color contrast (WCAG-aware) across all sections, especially on dark-mode/glassmorphism surfaces."
+  ],
+  "known_issues": [
+    "Text readability/contrast is insufficient in current design; adjust color choices (and/or typography/background overlays) to improve legibility."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-implement-a-production-ready-single-page-fintech-marketing-website-with-the-following-sections-in-order-hero-features-how-it-works-product-preview-trust-stats-counter-pricing-final-cta-footer",
+      "title": "Implement a production-ready, single-page fintech marketing website with the following sections in order: Hero, Features, How It Works, Product Preview, Trust, Stats Counter, Pricing, Final CTA, Footer.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-premium-futuristic-visual-system-dark-mode-primary-theme-deep-navy-dark-blue-glassmorphism-panels-soft-gradients-glowing-neon-cyan-purple-accents-modern-typography-and-clear-conversion-oriented-hierarchy",
+      "title": "Apply a cohesive premium, futuristic visual system: dark-mode primary theme (deep navy/dark blue), glassmorphism panels, soft gradients, glowing neon cyan/purple accents, modern typography, and clear conversion-oriented hierarchy.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-interactive-3d-hero-experience-using-react-three-fiber-three-js-feel-a-floating-3d-fintech-dashboard-preview-in-space-with-mouse-reactive-movement-and-subtle-depth-parallax",
+      "title": "Build an interactive 3D Hero experience using React Three Fiber/Three.js feel: a floating 3D fintech dashboard preview in space, with mouse-reactive movement and subtle depth/parallax.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-3d-and-micro-interactions-across-the-page-floating-3d-credit-cards-charts-coins-elements-3d-feature-cards-with-hover-animation-and-lightweight-animated-data-visualizations-where-appropriate",
+      "title": "Add 3D and micro-interactions across the page: floating 3D credit cards/charts/coins elements, 3D feature cards with hover animation, and lightweight animated data visualizations where appropriate.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-hero-content-exactly-headline-the-future-of-digital-finance-starts-here-subheadline-secure-instant-borderless-ctas-get-started-and-view-demo-trust-badges-secure-fast-trusted-by-thousands",
+      "title": "Implement Hero content exactly: headline \"The Future of Digital Finance Starts Here\"; subheadline \"Secure. Instant. Borderless.\"; CTAs \"Get Started\" and \"View Demo\"; trust badges \"Secure • Fast • Trusted by thousands\".",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-features-section-with-the-six-feature-items-instant-payments-smart-investments-ai-fraud-protection-multi-currency-wallet-real-time-analytics-seamless-integrations",
+      "title": "Implement Features section with the six feature items: Instant Payments, Smart Investments, AI Fraud Protection, Multi-Currency Wallet, Real-time Analytics, Seamless Integrations.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-how-it-works-as-a-3-step-animated-flow-with-icons-create-account-connect-bank-wallet-send-save-invest",
+      "title": "Implement How It Works as a 3-step animated flow with icons: Create Account; Connect Bank / Wallet; Send, Save, Invest.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-product-preview-as-an-interactive-3d-mockup-scene-showcasing-mobile-app-screen-analytics-dashboard-transaction-history-investment-panel-content-can-be-stylized-mock-data",
+      "title": "Implement Product Preview as an interactive 3D mockup/scene showcasing: Mobile app screen, Analytics dashboard, Transaction history, Investment panel (content can be stylized mock data).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-trust-section-including-security-stats-encryption-highlights-partner-logos-and-testimonials-with-profile-avatars",
+      "title": "Implement Trust section including: security stats, encryption highlights, partner logos, and testimonials with profile avatars.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-stats-counter-with-animated-metrics-2b-transactions-processed-500k-users-120-countries-supported-99-99-uptime-triggered-on-scroll-into-view",
+      "title": "Implement Stats Counter with animated metrics: \"$2B+ Transactions Processed\", \"500K+ Users\", \"120+ Countries Supported\", \"99.99% Uptime\" triggered on scroll into view.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-pricing-section-with-three-modern-glowing-pricing-cards-starter-pro-enterprise-each-with-clear-feature-bullets-and-a-cta-button",
+      "title": "Implement Pricing section with three modern glowing pricing cards: Starter, Pro, Enterprise, each with clear feature bullets and a CTA button.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-final-cta-conversion-block-with-headline-join-the-next-generation-of-finance-and-buttons-create-free-account-and-talk-to-sales-include-a-lightweight-lead-capture-flow-that-stores-submissions-in-the-motoko-canister-no-third-party-email-services",
+      "title": "Implement Final CTA conversion block with headline \"Join the next generation of finance\" and buttons \"Create Free Account\" and \"Talk to Sales\"; include a lightweight lead-capture flow that stores submissions in the Motoko canister (no third-party email/services).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-footer-with-company-links-product-links-social-media-icons-and-a-newsletter-signup-form-that-stores-emails-in-the-motoko-canister-no-third-party-email-services",
+      "title": "Implement Footer with: company links, product links, social media icons, and a newsletter signup form that stores emails in the Motoko canister (no third-party email/services).",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-smooth-motion-system-scroll-triggered-section-reveals-parallax-depth-cues-and-polished-transitions-respect-accessibility-with-reduced-motion-support",
+      "title": "Implement smooth motion system: scroll-triggered section reveals, parallax depth cues, and polished transitions; respect accessibility with reduced-motion support.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-optimize-for-performance-and-responsiveness-keep-the-site-lightweight-fast-loading-lazy-load-heavier-3d-scenes-and-ensure-high-responsiveness-on-mobile",
+      "title": "Optimize for performance and responsiveness: keep the site lightweight/fast-loading, lazy-load heavier 3D scenes, and ensure high responsiveness on mobile.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-top-navigation-header-suitable-for-conversion-brand-anchor-links-to-sections-a-prominent-cta-matching-the-futuristic-fintech-theme",
+      "title": "Add a top navigation header suitable for conversion (brand + anchor links to sections + a prominent CTA) matching the futuristic fintech theme.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-required-static-image-assets-logo-partner-logos-testimonial-avatars-and-render-them-from-frontend-public-assets-generated-without-routing-images-through-the-backend",
+      "title": "Generate and include required static image assets (logo, partner logos, testimonial avatars) and render them from frontend/public/assets/generated without routing images through the backend.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-improve-overall-text-readability-by-adjusting-the-dark-mode-color-tokens-and-global-styles-so-body-text-muted-text-and-secondary-text-meet-strong-contrast-on-the-site-background-and-glass-panels",
+      "title": "Improve overall text readability by adjusting the dark-mode color tokens and global styles so body text, muted text, and secondary text meet strong contrast on the site background and glass panels.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-audit-and-fix-section-level-tailwind-text-opacity-usage-e-g-text-foreground-60-70-80-so-paragraph-text-nav-links-footer-links-and-small-labels-remain-readable-against-both-the-radial-gradient-background-and-over-3d-animated-backgrounds",
+      "title": "Audit and fix section-level Tailwind text opacity usage (e.g., text-foreground/60, /70, /80) so paragraph text, nav links, footer links, and small labels remain readable against both the radial gradient background and over 3D/animated backgrounds.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-glassmorphism-panels-do-not-reduce-legibility-adjust-the-glass-panel-utility-and-any-dependent-styling-to-provide-sufficient-background-opacity-and-or-overlay-so-text-inside-glasspanel-components-is-consistently-readable-across-all-sections",
+      "title": "Ensure glassmorphism panels do not reduce legibility: adjust the .glass-panel utility (and any dependent styling) to provide sufficient background opacity and/or overlay so text inside GlassPanel components is consistently readable across all sections.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a premium, futuristic dark-mode 3D fintech website with conversion-focused layout and interactive WebGL/Three.js-style visuals",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement required site structure/sections: Hero, Features, How It Works, Product Preview, Trust, Stats Counter, Pricing, Final CTA, Footer",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add 3D and interactive elements: floating 3D cards/charts/coins, interactive hero dashboard, mouse-reactive elements, parallax depth, scroll animations, animated data visualizations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Apply visual style system: glassmorphism, soft gradients, dark gradient background with subtle particles, deep navy primary with neon cyan/purple glow accents, modern typography and hierarchy",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Ensure performance and UX requirements: extremely smooth animations, high responsiveness/mobile support, lightweight fast loading, conversion-optimized CTAs and trust elements",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Premium dark-mode 3D fintech marketing website with interactive WebGL hero and conversion-focused sections",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

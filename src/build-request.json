@@ -1,0 +1,75 @@
+{
+  "kind": "build_request",
+  "title": "Improve text readability and color contrast across the marketing site",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-18",
+      "text": "Improve overall text readability by adjusting the dark-mode color tokens and global styles so body text, muted text, and secondary text meet strong contrast on the site background and glass panels.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make the text readable and use colour that will make the texts readfable"
+        ]
+      },
+      "acceptanceCriteria": [
+        "In dark mode, default body text and common secondary text styles (e.g., muted/secondary paragraphs) are clearly readable on the page background and on glass panels.",
+        "Update the relevant CSS variables and/or utility classes (e.g., foreground/muted-foreground/card and glass-panel styling) to improve contrast without breaking the existing futuristic theme.",
+        "Text contrast meets at least WCAG AA (4.5:1) for normal text in the primary marketing sections (Hero, Features, How It Works, Product Preview, Trust, Stats, Pricing, Final CTA, Footer)."
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Audit and fix section-level Tailwind text opacity usage (e.g., text-foreground/60, /70, /80) so paragraph text, nav links, footer links, and small labels remain readable against both the radial gradient background and over 3D/animated backgrounds.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make the text readable and use colour that will make the texts readfable"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary paragraph text in sections (e.g., section subtitles and card descriptions) uses a readability-safe color/opacity that remains legible on dark backgrounds.",
+        "Navigation (header + mobile sheet) link text is readable in all states (default/hover) against the glass header background.",
+        "Footer small text and links remain readable (including disabled/placeholder states in the newsletter input)."
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Ensure glassmorphism panels do not reduce legibility: adjust the .glass-panel utility (and any dependent styling) to provide sufficient background opacity and/or overlay so text inside GlassPanel components is consistently readable across all sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make the text readable and use colour that will make the texts readfable"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Text inside GlassPanel components (feature cards, trust stats, testimonials, partner logo container, etc.) is readable regardless of what’s behind the panel.",
+        "Glass panel borders/backgrounds still match the existing premium futuristic design, but with improved legibility.",
+        "No regressions to layout spacing or component composition (GlassPanel remains a wrapper component)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutable paths must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui (compose instead of modifying).",
+    "Keep the existing site structure and content; only adjust styling/colors/contrast for readability.",
+    "Do not add third-party services or new backend dependencies."
+  ],
+  "nonGoals": [
+    "Adding new sections or changing marketing copy.",
+    "Rebuilding the visual theme from scratch (only readability/contrast improvements are in scope).",
+    "Backend changes to Motoko lead/newsletter storage APIs."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,2 +1,3 @@
-# premium-dark-mode-3d-fintech-marketing-website-with-interactive-webgl-hero-and-c
-Exported from Caffeine project: Premium dark-mode 3D fintech marketing website with interactive WebGL hero and conversion-focused sections
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

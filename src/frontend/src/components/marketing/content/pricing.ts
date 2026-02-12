@@ -1,0 +1,48 @@
+export const pricingTiers = [
+  {
+    name: 'Starter',
+    price: 'Free',
+    period: 'Forever',
+    recommended: false,
+    cta: 'Get Started',
+    features: [
+      'Up to 10 transactions per month',
+      'Basic analytics dashboard',
+      'Email support',
+      'Single currency wallet',
+      'Mobile app access',
+    ],
+  },
+  {
+    name: 'Pro',
+    price: '$29',
+    period: 'per month',
+    recommended: true,
+    cta: 'Start Free Trial',
+    features: [
+      'Unlimited transactions',
+      'Advanced analytics & insights',
+      'Priority 24/7 support',
+      'Multi-currency wallet',
+      'API access',
+      'AI fraud protection',
+      'Custom integrations',
+    ],
+  },
+  {
+    name: 'Enterprise',
+    price: 'Custom',
+    period: 'Contact sales',
+    recommended: false,
+    cta: 'Contact Sales',
+    features: [
+      'Everything in Pro',
+      'Dedicated account manager',
+      'Custom SLA agreements',
+      'Advanced security features',
+      'White-label options',
+      'On-premise deployment',
+      'Custom development',
+    ],
+  },
+];
